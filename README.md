@@ -1,17 +1,20 @@
-# my_flutter_app
+Fuel Cost Planner
 
-A new Flutter project.
+It is an app used to calculate the cost of the trip and then divides the total among the passengers.
+The user enter the distance,consumption per km,fuel price, and the nb of passengers.
+The app shows the fuel needed,total cost,cost per km, and the cost per passenger.
 
-## Getting Started
+formulas we used : 
+fuel needed=distance*consumption
+total cost=fuel needed*price
+cost per km=total cost/distance
+cost per passenger=total cost/nb of passengers
 
-This project is a starting point for a Flutter application.
+There are 4 project files :
+main.dart => where the app starts
+textfield.dart => to custom the widget
+trip.dart => the trip class and calculations 
+home.dart => the screen 
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Done by Ali Hassan 
+id 12632564
