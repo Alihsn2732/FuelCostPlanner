@@ -56,7 +56,7 @@ class _HomeState extends State<Home> {
               const SizedBox(height: 20.0),
               MyTextField(controller: _controllerDistance, hint: 'distance(km)'),
               const SizedBox(height: 20.0),
-              MyTextField(controller: _controllerConsumption, hint: 'consumption(L/100km)'),
+              MyTextField(controller: _controllerConsumption, hint: 'consumption(L/km)'),
               const SizedBox(height: 20.0),
               MyTextField(controller: _controllerPrice, hint: 'fuel price/liter'),
               const SizedBox(height: 20.0),
