@@ -18,7 +18,7 @@ class Trip {
 
   double fuelNeeded(){
 
-    return (_distance/100)*_consumption;
+    return _distance*_consumption;
   }
 
   double totalCost(){
